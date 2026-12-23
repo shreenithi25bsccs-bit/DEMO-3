@@ -1,0 +1,608 @@
+import '../models/hobby.dart';
+
+/// The friendly hobbies Hobby Hunt focuses on.
+const List<Hobby> kHobbies = [
+  Hobby(
+    id: 'drawing',
+    name: 'Drawing',
+    emoji: '🎨',
+    colorValue: 0xFFFF8A5B,
+    tagline: 'Doodle, sketch and let your pencil wander.',
+    description: 'Drawing is the easiest way to start creating — all you need is a pen and any piece of paper. No talent needed, just a little curiosity.',
+    startNote: 'Start for ₹0 with a pen and paper you already own.',
+    vibes: ['Relaxing', 'Easy start', '10–20 min'],
+    starterItems: [
+      StarterItem(name: 'Paper or a notebook', costLabel: '₹0 at home'),
+      StarterItem(name: 'Pencil (HB or 2B)', costLabel: '₹10', cost: 10),
+      StarterItem(name: 'Eraser', costLabel: '₹5', cost: 5),
+      StarterItem(name: 'Black pen / fine-liner', costLabel: '₹20', cost: 20),
+      StarterItem(
+        name: 'Colour pencils (optional)',
+        costLabel: '₹80',
+        cost: 80,
+      ),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Doodle Dots & Lines',
+        minutes: 10,
+        steps: [
+          'Grab a pen or pencil and any paper.',
+          'Fill half a page with lines, circles, dots and spirals.',
+          'No rules — just let your hand move.',
+        ],
+        tip: 'There is no wrong line. Scribbling counts!',
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Draw Your Favourite Mug',
+        minutes: 15,
+        steps: [
+          'Pick a cup, bottle or fruit in front of you.',
+          'Draw its outline slowly, then add one small detail.',
+          'Look at the object more than at your paper.',
+        ],
+        tip: "It doesn't have to look real — it just has to look like yours.",
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'Shapes into Animals',
+        minutes: 15,
+        steps: [
+          'Draw 3 big circles on your page.',
+          'Turn each circle into a different animal using ears, eyes and tails.',
+          'Give each one a funny name.',
+        ],
+        tip: 'Start with the big shape first, then add the small details.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Blind Contour Hand',
+        minutes: 10,
+        steps: [
+          'Place your other hand on the table.',
+          'Draw it without looking at the paper — keep your eyes on your hand only.',
+          'Laugh at the funny result!',
+        ],
+        tip: "It will look wobbly. That's the fun part.",
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'Light & Dark Shading',
+        minutes: 15,
+        steps: [
+          'Draw a big circle.',
+          'Shade one side dark and keep the other side light.',
+          'Blend the middle softly with your finger or a tissue.',
+        ],
+        tip: 'Press lightly and build up slowly.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Your Comfort Place',
+        minutes: 20,
+        steps: [
+          'Think of a place that makes you happy.',
+          'Sketch a tiny postcard of it — just 3 or 4 big things.',
+          'Add one colour if you like.',
+        ],
+        tip: 'Tiny is enough. A postcard-size drawing is perfect.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Draw It Again',
+        minutes: 15,
+        steps: [
+          'Redraw the object you drew on Day 2.',
+          'Put both drawings side by side.',
+          'Look how much you improved in one week!',
+        ],
+        tip: 'Then open Drawing Studio and celebrate with a free doodle.',
+      ),
+    ],
+  ),
+  Hobby(
+    id: 'mandala',
+    name: 'Mandala Art',
+    emoji: '🪷',
+    colorValue: 0xFF8B7CF6,
+    tagline: 'Circle, repeat, relax.',
+    description: 'A mandala is a pretty pattern that grows from one dot in a circle. You repeat simple shapes, and somehow it becomes the most calming thing you have drawn all week.',
+    startNote:
+        'All you really need is paper, a pencil and something round to trace.',
+    vibes: ['Calming', 'Focused', '15–20 min'],
+    starterItems: [
+      StarterItem(name: 'Plain paper', costLabel: '₹0 at home'),
+      StarterItem(name: 'Pencil + eraser', costLabel: '₹15', cost: 15),
+      StarterItem(name: 'Round lid or bowl to trace', costLabel: '₹0 at home'),
+      StarterItem(name: 'Compass (optional)', costLabel: '₹40', cost: 40),
+      StarterItem(name: 'Black gel pen', costLabel: '₹20', cost: 20),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Trace Your Circle',
+        minutes: 5,
+        steps: [
+          'Find a round lid, bowl or glass.',
+          'Trace around it in the middle of your paper.',
+          'Add a dot in the centre — that is your mandala base!',
+        ],
+        tip: 'A slightly wobbly circle is part of the charm.',
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Dots & Cross Lines',
+        minutes: 10,
+        steps: [
+          'Put a dot in the centre.',
+          'Draw 4 lines through it — like a plus sign.',
+          'Draw 2 more lines through the middle so there are 8 directions.',
+        ],
+        tip: 'Use a ruler if you like, or draw freehand and relax.',
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'Petals Around the Dot',
+        minutes: 15,
+        steps: [
+          'Draw a small curved petal touching the centre dot.',
+          'Repeat the same petal all the way around the dot.',
+          'Keep them roughly the same size — slow and steady.',
+        ],
+        tip: 'Count each petal out loud to stay in rhythm.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Ring of Circles',
+        minutes: 15,
+        steps: [
+          'Draw one small circle just outside each petal.',
+          'Add a dot inside every circle.',
+          'Step back and see your pattern grow.',
+        ],
+        tip: "If you mess up, turn it into a new shape — no one will know!",
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'Add a Shape',
+        minutes: 20,
+        steps: [
+          'Draw triangles or leaves between the circles.',
+          'Repeat the same shape all around.',
+          'Add one more ring if you have space.',
+        ],
+        tip: 'Repetition is what makes a mandala so calming.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Ink It Neatly',
+        minutes: 20,
+        steps: [
+          'Take a black gel pen.',
+          'Slowly trace over your pencil lines.',
+          'Erase any pencil lines you can still see after the ink dries.',
+        ],
+        tip: 'Go slow. Breathe out as you draw each line.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Colour & Admire',
+        minutes: 20,
+        steps: [
+          'Colour a few petals with any colours you have.',
+          'Or shade them softly with a pencil.',
+          'Hold your mandala at arm’s length and admire it!',
+        ],
+        tip: 'You made your own mandala in 7 days. Put it on your wall.',
+      ),
+    ],
+  ),
+  Hobby(
+    id: 'makeup',
+    name: 'Makeup Artist',
+    emoji: '💄',
+    colorValue: 0xFFF06292,
+    tagline: 'Play with colour, find your glow.',
+    description: 'Makeup is just art on your own face — playful, colourful and totally reversible. Try one tiny thing a day and notice how it changes your mood.',
+    startNote: 'Start with whatever makeup you already have — ₹0 needed.',
+    vibes: ['Playful', 'Confidence', '5–20 min'],
+    starterItems: [
+      StarterItem(
+        name: 'Mirror (phone camera works!)',
+        costLabel: '₹0 at home',
+      ),
+      StarterItem(name: 'Makeup you already own', costLabel: '₹0 at home'),
+      StarterItem(name: 'Cotton buds + tissues', costLabel: '₹0–20', cost: 20),
+      StarterItem(name: 'Makeup sponges', costLabel: '₹30–50', cost: 50),
+      StarterItem(
+        name: '3 travel brushes (optional)',
+        costLabel: '₹100',
+        cost: 100,
+      ),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Meet Your Face',
+        minutes: 5,
+        steps: [
+          'Look in a mirror (or your phone camera).',
+          'Notice your eye shape, face shape and favourite feature.',
+          'Say one nice thing about your face out loud.',
+        ],
+        tip: "Makeup is for fun and self-expression — there's no right way.",
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Clean & Fresh Base',
+        minutes: 5,
+        steps: [
+          'Wash your face gently with water or a cleanser.',
+          'Apply a light moisturiser.',
+          'Add sunscreen if you have it — always a good idea!',
+        ],
+        tip: 'A fresh base makes every look easier.',
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'The Perfect Lip',
+        minutes: 10,
+        steps: [
+          'Pick a lip colour you already own.',
+          'Dab it in the centre of your lips and blend out with a finger.',
+          'Blot with a tissue and reapply for a soft tint.',
+        ],
+        tip: 'Blotting makes lipstick last longer and look natural.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Brows & Lashes',
+        minutes: 10,
+        steps: [
+          'Brush your eyebrows upward.',
+          'Lightly fill any gaps with a brow pencil or dark eyeshadow.',
+          'Curl your lashes or add a coat of mascara.',
+        ],
+        tip: 'Light, tiny strokes look most natural.',
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'One Bold Colour',
+        minutes: 15,
+        steps: [
+          'Choose one bold colour — eyeliner, kajal or lipstick.',
+          'Apply it on one feature and keep the rest simple.',
+          'Take a close-up look and see how it changes your mood.',
+        ],
+        tip: 'Play! You can wipe it off and try a different colour.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Simple Party Look',
+        minutes: 20,
+        steps: [
+          'Start with your fresh base from Day 2.',
+          'Add a soft eyeshadow or liner and a lip colour.',
+          'Finish with a tiny bit of blush or highlighter if you have it.',
+        ],
+        tip: 'Keep a tissue handy for quick fixes.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Your Signature Look',
+        minutes: 20,
+        steps: [
+          'Recreate your favourite look from this week.',
+          'Ask a friend or family member to admire it (optional!).',
+          'Take a selfie and note how you felt.',
+        ],
+        tip: 'Practice makes it faster — and confidence looks good on you.',
+      ),
+    ],
+  ),
+  Hobby(
+    id: 'dream_room',
+    name: 'Dream Room Designer',
+    emoji: '🛋️',
+    colorValue: 0xFF4DB6AC,
+    tagline: 'Design a cosy little room that feels like you.',
+    description: 'Pick a colour theme, add your favourite decorations and build a tiny dream room — no budget and no rules, just imagination.',
+    startNote:
+        'Start for ₹0 — all you need is your imagination and this studio.',
+    vibes: ['Cosy', 'Creative', '10–15 min'],
+    starterItems: [
+      StarterItem(name: 'Your imagination', costLabel: '₹0 at home'),
+      StarterItem(name: 'Paper to sketch room ideas', costLabel: '₹0 at home'),
+      StarterItem(name: 'Pencil for quick plans', costLabel: '₹10', cost: 10),
+      StarterItem(
+        name: 'Colour pencils (optional)',
+        costLabel: '₹80',
+        cost: 80,
+      ),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Pick Your Room Vibe',
+        minutes: 10,
+        steps: [
+          'Think of a room that makes you feel happy and calm.',
+          'Choose one main colour for the walls.',
+          'Write down three words that describe your dream room.',
+        ],
+        tip: 'There are no wrong colours — pick what makes you smile.',
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Cozy Corner',
+        minutes: 10,
+        steps: [
+          'Find one cosy corner in your room.',
+          'Add a soft cushion, blanket or pillow there.',
+          'Imagine sitting there with a favourite book.',
+        ],
+        tip: 'A cosy corner can be tiny — one cushion is enough.',
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'Wall Decoration',
+        minutes: 15,
+        steps: [
+          'Choose one wall to decorate.',
+          'Add posters, art or fairy lights.',
+          'Keep one wall simple so it feels balanced.',
+        ],
+        tip: 'Group small decorations together for a neat look.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Add a Plant',
+        minutes: 10,
+        steps: [
+          'Pick a plant that fits your room style.',
+          'Place it near a window or beside your bed.',
+          'Notice how it makes the room feel fresher.',
+        ],
+        tip: 'A tiny succulent counts as a plant too!',
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'Light It Up',
+        minutes: 10,
+        steps: [
+          'Choose a lamp or fairy lights for your room.',
+          'Place light where you read or relax.',
+          'Try a warm colour to make it extra cosy.',
+        ],
+        tip: 'Soft light makes any room feel like a hug.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Mini Room Design',
+        minutes: 20,
+        steps: [
+          'Open the Dream Room Studio.',
+          'Pick a colour theme and add your favourite decorations.',
+          'Arrange the stickers until your room feels just right.',
+        ],
+        tip: 'Save it to My Gallery so you can visit it anytime.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Dream Room Tour',
+        minutes: 15,
+        steps: [
+          'Create a second room with a completely different mood.',
+          'Compare both designs side by side.',
+          'Tell someone about your favourite room idea.',
+        ],
+        tip: 'You are a room designer now — keep collecting ideas!',
+      ),
+    ],
+  ),
+  Hobby(
+    id: 'garden',
+    name: 'Garden Creator',
+    emoji: '🌻',
+    colorValue: 0xFF66BB6A,
+    tagline: 'Grow a happy little garden full of colour.',
+    description: 'Plan a cheerful garden with flowers, plants and sweet decorations. Pick a theme, place your favourites and watch a tiny green world appear.',
+    startNote: 'Start for ₹0 — design a whole garden right on your screen.',
+    vibes: ['Fresh', 'Calming', '10–15 min'],
+    starterItems: [
+      StarterItem(name: 'Your imagination', costLabel: '₹0 at home'),
+      StarterItem(name: 'Paper for garden plans', costLabel: '₹0 at home'),
+      StarterItem(name: 'Pencil or sketch pen', costLabel: '₹10', cost: 10),
+      StarterItem(
+        name: 'Colour pencils (optional)',
+        costLabel: '₹80',
+        cost: 80,
+      ),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Garden Dreaming',
+        minutes: 10,
+        steps: [
+          'Close your eyes and imagine your perfect garden.',
+          'Pick one favourite flower and one favourite colour.',
+          'Draw a quick idea on paper if you like.',
+        ],
+        tip: 'A balcony pot or a huge park — both count!',
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Colour Palette',
+        minutes: 10,
+        steps: [
+          'Choose three colours for your garden.',
+          'Pick one flower for each colour.',
+          'Think about which colour will stand out most.',
+        ],
+        tip: 'Three colours always look happy together.',
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'Path & Stones',
+        minutes: 10,
+        steps: [
+          'Imagine a little path through your garden.',
+          'Add stepping stones or a cute garden sign.',
+          'Picture walking along the path slowly.',
+        ],
+        tip: 'A winding path makes a garden feel like an adventure.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Add Some Green',
+        minutes: 10,
+        steps: [
+          'Choose a tree, bush or leafy plant.',
+          'Place it at the back of your garden design.',
+          'Add smaller plants in front for depth.',
+        ],
+        tip: 'Tall plants at the back make the garden look bigger.',
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'Garden Friends',
+        minutes: 10,
+        steps: [
+          'Add a butterfly or a little garden visitor.',
+          'Place a wind chime or fairy lights for extra charm.',
+          'Think about how your garden sounds and smells.',
+        ],
+        tip: 'Small details make a garden feel alive.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Build Your Garden',
+        minutes: 20,
+        steps: [
+          'Open the Garden Creator Studio.',
+          'Pick a theme and tap your favourite flowers and decorations.',
+          'Save your garden to My Gallery.',
+        ],
+        tip: 'Try a different theme next time for a new mood.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Garden Makeover',
+        minutes: 15,
+        steps: [
+          'Create a brand-new garden design.',
+          'Change the colours and try new flowers.',
+          'Keep both gardens safely in My Gallery.',
+        ],
+        tip: 'Every garden you save is a new little world.',
+      ),
+    ],
+  ),
+  Hobby(
+    id: 'pet',
+    name: 'Cute Pet Creator',
+    emoji: '🐶',
+    colorValue: 0xFFFFB74D,
+    tagline: 'Create an adorable pet and dress it up.',
+    description: 'Pick a cute pet, choose its colour and add sweet accessories. It is a tiny dose of happy — no feeding or walks required!',
+    startNote: 'Start for ₹0 — create all the cute pets you like.',
+    vibes: ['Playful', 'Happy', '5–15 min'],
+    starterItems: [
+      StarterItem(name: 'Your imagination', costLabel: '₹0 at home'),
+      StarterItem(name: 'Paper for pet doodles', costLabel: '₹0 at home'),
+      StarterItem(name: 'Pencil or sketch pen', costLabel: '₹10', cost: 10),
+      StarterItem(
+        name: 'Colour pencils (optional)',
+        costLabel: '₹80',
+        cost: 80,
+      ),
+    ],
+    days: [
+      ChallengeDay(
+        day: 1,
+        title: 'Pick Your Pet',
+        minutes: 5,
+        steps: [
+          'Choose your favourite cute animal.',
+          'Give your pet a happy little name.',
+          'Say its name out loud and smile.',
+        ],
+        tip: 'Puppy, kitty, bunny or hamster — all are welcome.',
+      ),
+      ChallengeDay(
+        day: 2,
+        title: 'Pet Colours',
+        minutes: 10,
+        steps: [
+          'Pick a colour for your pet.',
+          'Try a fun colour if you are feeling playful.',
+          'Imagine your pet’s happy face.',
+        ],
+        tip: 'Rainbow pets are allowed in Hobby Hunt!',
+      ),
+      ChallengeDay(
+        day: 3,
+        title: 'Cute Accessory',
+        minutes: 10,
+        steps: [
+          'Choose one accessory for your pet.',
+          'A bow, collar, crown or scarf all work.',
+          'Match the accessory to your pet’s colour.',
+        ],
+        tip: 'One accessory is enough to make your pet special.',
+      ),
+      ChallengeDay(
+        day: 4,
+        title: 'Pet’s Favourite Thing',
+        minutes: 10,
+        steps: [
+          'Think of what your pet loves most.',
+          'Add a toy, treat or cosy nap spot.',
+          'Give your pet a tiny backstory.',
+        ],
+        tip: 'Happy pets make happy stories.',
+      ),
+      ChallengeDay(
+        day: 5,
+        title: 'Draw Your Pet',
+        minutes: 15,
+        steps: [
+          'Sketch your pet on paper or just plan it in your head.',
+          'Add its cute accessory.',
+          'Take a moment to admire your creation.',
+        ],
+        tip: 'Simple shapes make super cute pets.',
+      ),
+      ChallengeDay(
+        day: 6,
+        title: 'Create Your Pet',
+        minutes: 15,
+        steps: [
+          'Open the Cute Pet Creator Studio.',
+          'Pick a theme and add your favourite pet stickers.',
+          'Save your pet to My Gallery.',
+        ],
+        tip: 'Save more than one pet so they can be friends.',
+      ),
+      ChallengeDay(
+        day: 7,
+        title: 'Pet Party',
+        minutes: 15,
+        steps: [
+          'Create another pet with a different theme.',
+          'Try accessories you have not used yet.',
+          'Look at all your cute pets in My Gallery.',
+        ],
+        tip: 'You are officially a Cute Pet Creator!',
+      ),
+    ],
+  ),
+];
+
+/// Returns the hobby with [id], or the first hobby if not found.
+Hobby hobbyById(String id) {
+  return kHobbies.firstWhere((h) => h.id == id, orElse: () => kHobbies.first);
+}
